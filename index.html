@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DesignSpace | Premium Interior Design</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Google Material Icons -->
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">DesignSpace</a>
+        <button
+          class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" >          
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end" id="navbarNav" >
+          
+       
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="journal.html">Journal</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 hero-content">
+            <h1 class="hero-title">Designing Spaces That Feel Like Home</h1>
+            <p class="hero-subtitle">
+              Personalized interiors crafted with style and comfort. Experience
+              luxury living tailored to your lifestyle.
+            </p>
+            <div class="hero-buttons">
+              <a href="contact.html" class="btn btn-primary"
+                >Book Free Consultation</a
+              >
+              <a href="gallery.html" class="btn btn-outline-primary"
+                >Explore Designs</a
+              >
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <!-- Bootstrap Carousel Start -->
+            <div
+              id="heroCarousel"
+              class="carousel slide"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH3dEsKnqln7DInT9ZShqx2804EQxBe__dygG-b6sDhkxiHhmn6Hhu5zDc3A6RDDcPw1MihNUK0hJI_-63e8oDJkjEpxQlZPwdPlcRSW2nYR-tiYFth702w4M9rTVwkm-PlnygYnXq1FF_7tVPCweTueGMVqkQCN4jnvXR6Y1aLw2IhBsngsBnP07w-iipW-rexzg7yV60UMJknYTAGEfuSXofkyxl-DDZ-Fi_pE1MsA3OPG806M05s9DJnLq6v1sNWcogX6P9xaU"
+                    class="d-block w-100 hero-image"
+                    alt="Sophisticated Interior 1"
+                  />
+                </div>
+                <div class="carousel-item">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu_d4LXAbmJzXvVDXBAzEW1XxDyc2Sz8ZSZGp_7fuaOirdgHeoszGq0uoR0CjrzQG3e4NlYYQvd-sck2-IwPAZ_kPJPeJdyCchBbgHskl-0fsT78LPAfoEYx8LDqYeQsi3pSpyEcZdrtOKT_15Hkp0u5SGU_0nXa4rFDRv-HmJnhI4s1yK_K36b6WLkpPWQLVfXsQwb2Oj0yN3_qVAGB7av-q9v40y2gc_bUWXg2zCZGomtJcGrfbSJWL0_Qplnxj21OQnT4gSe1w"
+                    class="d-block w-100 hero-image"
+                    alt="Sophisticated Interior 2"
+                  />
+                </div>
+                <div class="carousel-item">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM4QvTsTB7p-8VbFSwkVc6w9jr5EeRN6NFp48DcU9fBsnXzKIG3GTXW6ptoZziDhYkq_KxL3PecYOiva8j_w1b7hLwNdpVH02JDsTQrwgpX7CGnaYDXzPpsucnPVBFqRAzw3ugUysL3V9eefisWLZ6MJBlQD1GqIl7HPcZAuaiaOxiyn1mYoPTRrhF20wxVIPEKu_2AbOzFctfg5LcuSVyLNtlvPM9dFHK4vxyciIKnvbECnbGWE-fmxkp0g1Fzs509rXrBrH8bAI"
+                    class="d-block w-100 hero-image"
+                    alt="Sophisticated Interior 3"
+                  />
+                </div>
+              </div>
+              <!-- preview button logic in carousel-->
+              <button
+                class="carousel-control-prev" type="button" data-bs-target="#heroCarousel"  data-bs-slide="prev">
+                <span
+                  class="carousel-control-prev-icon" aria-hidden="true">
+                </span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#heroCarousel"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+            <!-- Bootstrap Carousel End -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+      <div class="container">
+        <h2 class="section-title text-center">Why Choose Us</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="feature-card">
+              <span class="material-icons feature-icon">draw</span>
+              <h3>Custom Designs</h3>
+              <p>
+                Tailored architectural solutions that reflect your personal
+                aesthetic.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="feature-card">
+              <span class="material-icons feature-icon">workspace_premium</span>
+              <h3>Premium Materials</h3>
+              <p>
+                Sourcing only the finest sustainable materials for your
+                projects.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="feature-card">
+              <span class="material-icons feature-icon">architecture</span>
+              <h3>Expert Designers</h3>
+              <p>
+                Award-winning professionals with decades of industry experience.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="feature-card">
+              <span class="material-icons feature-icon">schedule</span>
+              <h3>On-Time Delivery</h3>
+              <p>
+                Rigorous project management ensuring deadlines are always met.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Services Section -->
+    <section class="our-services">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Our Services</h2>
+          <p class="section-subtitle">
+            Transforming every corner of your life.
+          </p>
+          <a href="services.html" class="view-all-link">
+            View All Services
+            <span class="material-icons">arrow_forward</span>
+          </a>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="service-card">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu_d4LXAbmJzXvVDXBAzEW1XxDyc2Sz8ZSZGp_7fuaOirdgHeoszGq0uoR0CjrzQG3e4NlYYQvd-sck2-IwPAZ_kPJPeJdyCchBbgHskl-0fsT78LPAfoEYx8LDqYeQsi3pSpyEcZdrtOKT_15Hkp0u5SGU_0nXa4rFDRv-HmJnhI4s1yK_K36b6WLkpPWQLVfXsQwb2Oj0yN3_qVAGB7av-q9v40y2gc_bUWXg2zCZGomtJcGrfbSJWL0_Qplnxj21OQnT4gSe1w"
+                alt="Living Room"
+                class="service-image"
+              />
+              <div class="service-content">
+                <h3>Living Room</h3>
+                <p>Harmonious spaces for gathering and relaxation.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="service-card">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM4QvTsTB7p-8VbFSwkVc6w9jr5EeRN6NFp48DcU9fBsnXzKIG3GTXW6ptoZziDhYkq_KxL3PecYOiva8j_w1b7hLwNdpVH02JDsTQrwgpX7CGnaYDXzPpsucnPVBFqRAzw3ugUysL3V9eefisWLZ6MJBlQD1GqIl7HPcZAuaiaOxiyn1mYoPTRrhF20wxVIPEKu_2AbOzFctfg5LcuSVyLNtlvPM9dFHK4vxyciIKnvbECnbGWE-fmxkp0g1Fzs509rXrBrH8bAI"
+                alt="Bedroom"
+                class="service-image"
+              />
+              <div class="service-content">
+                <h3>Bedroom</h3>
+                <p>Private sanctuaries designed for restful sleep.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="service-card">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHchWAOKk2AoM1h-bPL8ceUK7j3K-Z7Q2vfhnV8MdmZlo0GWni_Zn_Nkk7R22PBNSJWbCMXmBZby03rBKfbgPTTA-ZGYeR5YyGsx-SPvDtU_ggD6U-H03DNB94stW8r1YSy02DhZIBBP32V43xUdRubSMXU6cPLkDL-m5MBa0gsZxrOZKk_EEaaPW5E50F7Ui0jon1vyxkeUL50teOmLRO6UGMQO9zk4En0LDUsHwibhmXR2wcDQ8Lx0rCaRrsbdL7hbjZysJ2giE"
+                alt="Kitchen"
+                class="service-image"
+              />
+              <div class="service-content">
+                <h3>Kitchen</h3>
+                <p>Functional elegance where culinary dreams come alive.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="service-card">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr9fkodzN5qrT2W8g7rfyKMvWzfyXoRiRMDpQ9LCgA_Ij2hxQcWWJB_2w5LYL8k_5vnVXk5Qos94IS-O1GgOwz4d6Xqa8U7CpTGbOBa3Cm6qblzPgmDBSo7_CdGt8Xizes4ptLGSjXIOoIaO9meD9GeTr5wLeNsQcSy7gp195rGUxGZ4lT0zCWkE7lD5yfsUmRSPeG2tboWUwNPeoUxJPUbuJrsJDj8kg1DN0Lf00AU0lOOfQi1xj6QJ-7kLDHWNfQD9ghF0YrUvg"
+                alt="Office"
+                class="service-image"
+              />
+              <div class="service-content">
+                <h3>Office</h3>
+                <p>Inspiring workspaces that foster productivity.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Design Journey Section -->
+    <section class="design-journey">
+      <div class="container">
+        <h2 class="section-title text-center">The Design Journey</h2>
+        <p class="section-subtitle text-center">
+          A seamless process from concept to completion.
+        </p>
+        <div class="row g-4 mt-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="journey-card">
+              <div class="journey-number">1</div>
+              <h3>Consultation</h3>
+              <p>Understanding your vision and spatial needs.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="journey-card">
+              <div class="journey-number">2</div>
+              <h3>Design</h3>
+              <p>Crafting moodboards and 3D architectural renders.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="journey-card">
+              <div class="journey-number">3</div>
+              <h3>Execution</h3>
+              <p>Premium craftsmanship meets professional management.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="journey-card">
+              <div class="journey-number">4</div>
+              <h3>Delivery</h3>
+              <p>The final reveal of your dream interior space.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+      <div class="container">
+        <h2 class="section-title text-center">What Our Clients Say</h2>
+        <div class="row g-4 mt-4">
+          <div class="col-lg-4">
+            <div class="testimonial-card">
+              <div class="stars">
+                <span class="material-icons">star</span>
+                <span class="material-icons">star</span>
+                <span class="material-icons">star</span>
+                <span class="material-icons">star</span>
+                <span class="material-icons">star</span>
+              </div>
+              <p class="testimonial-text">
+                "I really thankful to DesignSpace they suggested me some best design and turn my house into new 
+                futurlistic design which play an important role in style and colour combination."
+              </p>
+              <div class="testimonial-author">
+                <img
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt3uaiBMjA5BkT6BfCVBY3VJ-EASzQdxG0MCojgXyODgTLJGNU8IdN2reBbv5C5fAnacAzmuE8fIZEyd8itmvko0kuJ9e8sYIVI_rUNU62Bnj0eVabzPO9RwOJ3lNmZtTyP-n7dt9ldpanseLFQAIV8J1fEImxEeSKli8-aOR6RJUL93LCuDmBoYLn2j7KzqAWzmZ_7q0Qcg1vIavRkDEsdK2_iEJiLSXG7nG3u8ocKwIAir6PFkg-BTnz1I7CGqn_CDxjngdM3FE"
+                  alt="Client"
+                  class="author-image"
+                />
+                <div>
+                  <h4>Tommy Versity</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="testimonial-card">
+              <div class="stars">
+                <span class="material-icons">star</span>
+                <span class="material-icons">star</span>
+                <span class="material-icons">star</span>
+                <span class="material-icons">star</span>
+                <span class="material-icons">star</span>
+              </div>
+              <p class="testimonial-text">
+                " I Really appreciate DesingSpace for making and turning my bedroom into extraoridinary as dreamed."
+              </p>
+              <div class="testimonial-author">
+                <div>
+                  <h4>Franklin</h4>
+                  <p>God of Los Santos</p>
+                  <p>Architect</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="testimonial-card">
+              <div class="stars">
+                <span class="material-icons">star</span>
+                <span class="material-icons">star</span>
+                <span class="material-icons">star</span>
+                <span class="material-icons">star</span>
+                <span class="material-icons">star</span>
+              </div>
+              <p class="testimonial-text">
+                "Every corner of our home now tells a story. The expert
+                designers really listened to what we wanted and exceeded
+                expectations."
+              </p>
+              <div class="testimonial-author">
+                <div>
+                  <h4>Lester</h4>
+                  <p>Art Curator</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="container text-center">
+        <h2>Let's Build Your Dream Space</h2>
+        <p>
+          Join hundreds of satisfied homeowners who have elevated their living
+          experience with DesignSpace.
+        </p>
+        <a href="contact.html" class="btn btn-light btn-lg"
+          >Get Started Today</a
+        >
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 mb-4">
+            <h3 class="footer-brand">DesignSpace</h3>
+            <p>
+              Crafting premium interiors that redefine modern luxury and
+              comfort.
+            </p>
+          </div>
+          <div class="col-lg-2 col-md-4 mb-4">
+            <h4>Explore</h4>
+            <ul class="footer-links">
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="#">Designers</a></li>
+              <li><a href="journal.html">Journal</a></li>
+              <li><a href="#">Reviews</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-4 mb-4">
+            <h4>Contact</h4>
+            <ul class="footer-contact">
+              <li>
+                <span class="material-icons">mail</span>
+                hello@designspace.com
+              </li>
+              <li>
+                <span class="material-icons">call</span>
+                +91 94097 54321
+              </li>
+              <li>
+                <span class="material-icons">location_on</span>
+                Ahmedabad Thaltej Metro Station
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-4 mb-4">
+            <h4>Social</h4>
+            <div class="social-icons">
+              <a href="#"><span class="material-icons">share</span></a>
+              <a href="#"><span class="material-icons">public</span></a>
+            </div>
+          </div>
+        </div>
+        <hr class="footer-divider" />
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 DesignSpace Interior Collective. All rights reserved.
+          </p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery - DesignSpace</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Google Material Icons -->
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">DesignSpace</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="journal.html">Journal</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Gallery Hero -->
+    <section class="gallery-hero">
+      <div class="container">
+        <h1>Our Portfolio</h1>
+        <p class="lead">
+          Explore our stunning collection of interior design projects
+        </p>
+      </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="gallery-filters-section">
+      <div class="container">
+        <div class="gallery-filters">
+          <button class="filter-btn active" data-filter="all">
+            All Projects
+          </button>
+          <button class="filter-btn" data-filter="living">Living Room</button>
+          <button class="filter-btn" data-filter="bedroom">Bedroom</button>
+          <button class="filter-btn" data-filter="kitchen">Kitchen</button>
+          <button class="filter-btn" data-filter="office">Office</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-grid">
+      <div class="container">
+        <div class="row" id="galleryContainer">
+          <!-- Gallery Item 1 -->
+          <div class="col-md-6 col-lg-4 gallery-item" data-category="living">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu_d4LXAbmJzXvVDXBAzEW1XxDyc2Sz8ZSZGp_7fuaOirdgHeoszGq0uoR0CjrzQG3e4NlYYQvd-sck2-IwPAZ_kPJPeJdyCchBbgHskl-0fsT78LPAfoEYx8LDqYeQsi3pSpyEcZdrtOKT_15Hkp0u5SGU_0nXa4rFDRv-HmJnhI4s1yK_K36b6WLkpPWQLVfXsQwb2Oj0yN3_qVAGB7av-q9v40y2gc_bUWXg2zCZGomtJcGrfbSJWL0_Qplnxj21OQnT4gSe1w"
+              alt="Modern Living Room"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal1"
+              style="cursor: pointer"
+            />
+            <div
+              class="gallery-overlay"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal1"
+              style="cursor: pointer"
+            >
+              <h3>Modern Living Room</h3>
+              <p>Contemporary elegance with natural light</p>
+            </div>
+          </div>
+          <!-- Gallery Item 2 -->
+          <div class="col-md-6 col-lg-4 gallery-item" data-category="bedroom">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM4QvTsTB7p-8VbFSwkVc6w9jr5EeRN6NFp48DcU9fBsnXzKIG3GTXW6ptoZziDhYkq_KxL3PecYOiva8j_w1b7hLwNdpVH02JDsTQrwgpX7CGnaYDXzPpsucnPVBFqRAzw3ugUysL3V9eefisWLZ6MJBlQD1GqIl7HPcZAuaiaOxiyn1mYoPTRrhF20wxVIPEKu_2AbOzFctfg5LcuSVyLNtlvPM9dFHK4vxyciIKnvbECnbGWE-fmxkp0g1Fzs509rXrBrH8bAI"
+              alt="Luxury Bedroom"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal2"
+              style="cursor: pointer"
+            />
+            <div
+              class="gallery-overlay"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal2"
+              style="cursor: pointer"
+            >
+              <h3>Luxury Bedroom</h3>
+              <p>Serene sanctuary for ultimate relaxation</p>
+            </div>
+          </div>
+          <!-- Gallery Item 3 -->
+          <div class="col-md-6 col-lg-4 gallery-item" data-category="kitchen">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHchWAOKk2AoM1h-bPL8ceUK7j3K-Z7Q2vfhnV8MdmZlo0GWni_Zn_Nkk7R22PBNSJWbCMXmBZby03rBKfbgPTTA-ZGYeR5YyGsx-SPvDtU_ggD6U-H03DNB94stW8r1YSy02DhZIBBP32V43xUdRubSMXU6cPLkDL-m5MBa0gsZxrOZKk_EEaaPW5E50F7Ui0jon1vyxkeUL50teOmLRO6UGMQO9zk4En0LDUsHwibhmXR2wcDQ8Lx0rCaRrsbdL7hbjZysJ2giE"
+              alt="Modern Kitchen"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal3"
+              style="cursor: pointer"
+            />
+            <div
+              class="gallery-overlay"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal3"
+              style="cursor: pointer"
+            >
+              <h3>Modern Kitchen</h3>
+              <p>Functional beauty meets culinary passion</p>
+            </div>
+          </div>
+          <!-- Gallery Item 4 -->
+          <div class="col-md-6 col-lg-4 gallery-item" data-category="office">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr9fkodzN5qrT2W8g7rfyKMvWzfyXoRiRMDpQ9LCgA_Ij2hxQcWWJB_2w5LYL8k_5vnVXk5Qos94IS-O1GgOwz4d6Xqa8U7CpTGbOBa3Cm6qblzPgmDBSo7_CdGt8Xizes4ptLGSjXIOoIaO9meD9GeTr5wLeNsQcSy7gp195rGUxGZ4lT0zCWkE7lD5yfsUmRSPeG2tboWUwNPeoUxJPUbuJrsJDj8kg1DN0Lf00AU0lOOfQi1xj6QJ-7kLDHWNfQD9ghF0YrUvg"
+              alt="Executive Office"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal4"
+              style="cursor: pointer"
+            />
+            <div
+              class="gallery-overlay"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal4"
+              style="cursor: pointer"
+            >
+              <h3>Executive Office</h3>
+              <p>Professional workspace that inspires</p>
+            </div>
+          </div>
+          <!-- Gallery Item 5 -->
+          <div class="col-md-6 col-lg-4 gallery-item" data-category="living">
+            <img
+              src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800"
+              alt="Minimalist Living"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal5"
+              style="cursor: pointer"
+            />
+            <div
+              class="gallery-overlay"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal5"
+              style="cursor: pointer"
+            >
+              <h3>Minimalist Living</h3>
+              <p>Clean lines and spacious comfort</p>
+            </div>
+          </div>
+          <!-- Gallery Item 6 -->
+          <div class="col-md-6 col-lg-4 gallery-item" data-category="bedroom">
+            <img
+              src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800"
+              alt="Cozy Bedroom"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal6"
+              style="cursor: pointer"
+            />
+            <div
+              class="gallery-overlay"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal6"
+              style="cursor: pointer"
+            >
+              <h3>Cozy Bedroom</h3>
+              <p>Warmth and comfort combined</p>
+            </div>
+          </div>
+          <!-- Gallery Item 7 -->
+          <div class="col-md-6 col-lg-4 gallery-item" data-category="kitchen">
+            <img
+              src="https://images.unsplash.com/photo-1556912173-46c336c7fd55?w=800"
+              alt="Scandinavian Kitchen"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal7"
+              style="cursor: pointer"
+            />
+            <div
+              class="gallery-overlay"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal7"
+              style="cursor: pointer"
+            >
+              <h3>Scandinavian Kitchen</h3>
+              <p>Bright, airy, and functional</p>
+            </div>
+          </div>
+          <!-- Gallery Item 8 -->
+          <div class="col-md-6 col-lg-4 gallery-item" data-category="office">
+            <img
+              src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800"
+              alt="Home Office"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal8"
+              style="cursor: pointer"
+            />
+            <div
+              class="gallery-overlay"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal8"
+              style="cursor: pointer"
+            >
+              <h3>Home Office</h3>
+              <p>Productivity meets style</p>
+            </div>
+          </div>
+          <!-- Gallery Item 9 -->
+          <div class="col-md-6 col-lg-4 gallery-item" data-category="living">
+            <img
+              src="https://images.unsplash.com/photo-1567767292278-a4f21aa2d36e?w=800"
+              alt="Industrial Living"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal9"
+              style="cursor: pointer"
+            />
+            <div
+              class="gallery-overlay"
+              data-bs-toggle="modal"
+              data-bs-target="#galleryModal9"
+              style="cursor: pointer"
+            >
+              <h3>Industrial Living</h3>
+              <p>Raw elegance and modern touch</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bootstrap Modals for Gallery Items -->
+    <div class="modal fade"  id="galleryModal1" tabindex="-1" aria-labelledby="galleryModal1Label"  aria-hidden="true">
+      
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="galleryModal1Label">
+              Modern Living Room
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu_d4LXAbmJzXvVDXBAzEW1XxDyc2Sz8ZSZGp_7fuaOirdgHeoszGq0uoR0CjrzQG3e4NlYYQvd-sck2-IwPAZ_kPJPeJdyCchBbgHskl-0fsT78LPAfoEYx8LDqYeQsi3pSpyEcZdrtOKT_15Hkp0u5SGU_0nXa4rFDRv-HmJnhI4s1yK_K36b6WLkpPWQLVfXsQwb2Oj0yN3_qVAGB7av-q9v40y2gc_bUWXg2zCZGomtJcGrfbSJWL0_Qplnxj21OQnT4gSe1w"
+              alt="Modern Living Room"
+              class="img-fluid mb-3"
+            />
+            <p>
+              Contemporary elegance with natural light. This living room blends
+              comfort and style for a welcoming atmosphere.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="galleryModal2"
+      tabindex="-1"
+      aria-labelledby="galleryModal2Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="galleryModal2Label">Luxury Bedroom</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM4QvTsTB7p-8VbFSwkVc6w9jr5EeRN6NFp48DcU9fBsnXzKIG3GTXW6ptoZziDhYkq_KxL3PecYOiva8j_w1b7hLwNdpVH02JDsTQrwgpX7CGnaYDXzPpsucnPVBFqRAzw3ugUysL3V9eefisWLZ6MJBlQD1GqIl7HPcZAuaiaOxiyn1mYoPTRrhF20wxVIPEKu_2AbOzFctfg5LcuSVyLNtlvPM9dFHK4vxyciIKnvbECnbGWE-fmxkp0g1Fzs509rXrBrH8bAI"
+              alt="Luxury Bedroom"
+              class="img-fluid mb-3"
+            />
+            <p>
+              Serene sanctuary for ultimate relaxation. A bedroom designed for
+              peace and comfort.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="galleryModal3"
+      tabindex="-1"
+      aria-labelledby="galleryModal3Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="galleryModal3Label">Modern Kitchen</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHchWAOKk2AoM1h-bPL8ceUK7j3K-Z7Q2vfhnV8MdmZlo0GWni_Zn_Nkk7R22PBNSJWbCMXmBZby03rBKfbgPTTA-ZGYeR5YyGsx-SPvDtU_ggD6U-H03DNB94stW8r1YSy02DhZIBBP32V43xUdRubSMXU6cPLkDL-m5MBa0gsZxrOZKk_EEaaPW5E50F7Ui0jon1vyxkeUL50teOmLRO6UGMQO9zk4En0LDUsHwibhmXR2wcDQ8Lx0rCaRrsbdL7hbjZysJ2giE"
+              alt="Modern Kitchen"
+              class="img-fluid mb-3"
+            />
+            <p>
+              Functional beauty meets culinary passion. A kitchen that inspires
+              creativity.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="galleryModal4"
+      tabindex="-1"
+      aria-labelledby="galleryModal4Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="galleryModal4Label">
+              Executive Office
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr9fkodzN5qrT2W8g7rfyKMvWzfyXoRiRMDpQ9LCgA_Ij2hxQcWWJB_2w5LYL8k_5vnVXk5Qos94IS-O1GgOwz4d6Xqa8U7CpTGbOBa3Cm6qblzPgmDBSo7_CdGt8Xizes4ptLGSjXIOoIaO9meD9GeTr5wLeNsQcSy7gp195rGUxGZ4lT0zCWkE7lD5yfsUmRSPeG2tboWUwNPeoUxJPUbuJrsJDj8kg1DN0Lf00AU0lOOfQi1xj6QJ-7kLDHWNfQD9ghF0YrUvg"
+              alt="Executive Office"
+              class="img-fluid mb-3"
+            />
+            <p>
+              Professional workspace that inspires productivity and creativity.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="galleryModal5"
+      tabindex="-1"
+      aria-labelledby="galleryModal5Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="galleryModal5Label">
+              Minimalist Living
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <img
+              src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800"
+              alt="Minimalist Living"
+              class="img-fluid mb-3"
+            />
+            <p>
+              Clean lines and spacious comfort. Minimalist design for modern
+              living.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="galleryModal6"
+      tabindex="-1"
+      aria-labelledby="galleryModal6Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="galleryModal6Label">Cozy Bedroom</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <img
+              src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800"
+              alt="Cozy Bedroom"
+              class="img-fluid mb-3"
+            />
+            <p>
+              Warmth and comfort combined. A bedroom that feels like a retreat.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="galleryModal7"
+      tabindex="-1"
+      aria-labelledby="galleryModal7Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="galleryModal7Label">
+              Scandinavian Kitchen
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <img
+              src="https://images.unsplash.com/photo-1556912173-46c336c7fd55?w=800"
+              alt="Scandinavian Kitchen"
+              class="img-fluid mb-3"
+            />
+            <p>
+              Bright, airy, and functional. Scandinavian design for inspired
+              cooking.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="galleryModal8"
+      tabindex="-1"
+      aria-labelledby="galleryModal8Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="galleryModal8Label">Home Office</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <img
+              src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800"
+              alt="Home Office"
+              class="img-fluid mb-3"
+            />
+            <p>
+              Productivity meets style. A home office for modern professionals.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="galleryModal9"
+      tabindex="-1"
+      aria-labelledby="galleryModal9Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="galleryModal9Label">
+              Industrial Living
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <img
+              src="https://images.unsplash.com/photo-1567767292278-a4f21aa2d36e?w=800"
+              alt="Industrial Living"
+              class="img-fluid mb-3"
+            />
+            <p>
+              Raw elegance and modern touch. An industrial-inspired living
+              space.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Journal Grid (from journal.html) -->
+    <section class="journal-grid py-5">
+      <div class="container">
+        <h2 class="section-title text-center mb-5">Design Journal</h2>
+        <div class="row">
+          <div class="col-lg-4 col-md-6">
+            <div class="journal-card">
+              <img
+                src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800"
+                alt="Design Trends"
+                class="journal-image"
+              />
+              <div class="journal-content">
+                <p class="journal-date">December 15, 2024</p>
+                <h3>Top Interior Design Trends for 2025</h3>
+                <p>
+                  Discover the emerging styles, colors, and materials that will
+                  define luxury interiors in the coming year. From biophilic
+                  design to smart home integration, explore what's next.
+                </p>
+                <a href="#" class="read-more">
+                  Read More
+                  <span class="material-icons">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="journal-card">
+              <img
+                src="https://images.unsplash.com/photo-1615529182904-14819c35db37?w=800"
+                alt="Sustainable Design"
+                class="journal-image"
+              />
+              <div class="journal-content">
+                <p class="journal-date">December 10, 2024</p>
+                <h3>Sustainable Luxury: Eco-Friendly Design</h3>
+                <p>
+                  Learn how we incorporate sustainable materials and practices
+                  without compromising on style or quality. Discover the beauty
+                  of responsible design.
+                </p>
+                <a href="#" class="read-more">
+                  Read More
+                  <span class="material-icons">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="journal-card">
+              <img
+                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800"
+                alt="Color Psychology"
+                class="journal-image"
+              />
+              <div class="journal-content">
+                <p class="journal-date">December 5, 2024</p>
+                <h3>The Psychology of Color in Interiors</h3>
+                <p>
+                  Understanding how different hues affect mood and behavior can
+                  transform your living space. Explore the science behind color
+                  selection.
+                </p>
+                <a href="#" class="read-more">
+                  Read More
+                  <span class="material-icons">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="journal-card">
+              <img
+                src="https://images.unsplash.com/photo-1556912173-46c336c7fd55?w=800"
+                alt="Space Planning"
+                class="journal-image"
+              />
+              <div class="journal-content">
+                <p class="journal-date">November 28, 2024</p>
+                <h3>Maximizing Small Spaces with Style</h3>
+                <p>
+                  Expert tips and clever solutions for making the most of
+                  compact living areas. Discover how smart design can make any
+                  space feel larger and more functional.
+                </p>
+                <a href="#" class="read-more">
+                  Read More
+                  <span class="material-icons">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="journal-card">
+              <img
+                src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800"
+                alt="Lighting Design"
+                class="journal-image"
+              />
+              <div class="journal-content">
+                <p class="journal-date">November 20, 2024</p>
+                <h3>The Art of Lighting: Creating Ambiance</h3>
+                <p>
+                  Master the layered approach to lighting design. Learn how to
+                  combine ambient, task, and accent lighting to create the
+                  perfect atmosphere.
+                </p>
+                <a href="#" class="read-more">
+                  Read More
+                  <span class="material-icons">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="journal-card">
+              <img
+                src="https://images.unsplash.com/photo-1567767292278-a4f21aa2d36e?w=800"
+                alt="Texture and Materials"
+                class="journal-image"
+              />
+              <div class="journal-content">
+                <p class="journal-date">November 15, 2024</p>
+                <h3>Mixing Textures for Depth and Interest</h3>
+                <p>
+                  Discover the secret to creating visually rich interiors
+                  through thoughtful texture combinations. From velvet to
+                  concrete, learn the art of contrast.
+                </p>
+                <a href="#" class="read-more">
+                  Read More
+                  <span class="material-icons">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="journal-card">
+              <img
+                src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800"
+                alt="Minimalism"
+                class="journal-image"
+              />
+              <div class="journal-content">
+                <p class="journal-date">November 8, 2024</p>
+                <h3>The Power of Minimalist Design</h3>
+                <p>
+                  Less is more when done right. Explore how minimalist
+                  principles can create serene, sophisticated spaces that stand
+                  the test of time.
+                </p>
+                <a href="#" class="read-more">
+                  Read More
+                  <span class="material-icons">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="journal-card">
+              <img
+                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800"
+                alt="Custom Furniture"
+                class="journal-image"
+              />
+              <div class="journal-content">
+                <p class="journal-date">October 30, 2024</p>
+                <h3>The Value of Custom Furniture</h3>
+                <p>
+                  Why bespoke pieces make all the difference in luxury
+                  interiors. Learn about the craftsmanship and benefits of
+                  custom-designed furniture.
+                </p>
+                <a href="#" class="read-more">
+                  Read More
+                  <span class="material-icons">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="journal-card">
+              <img
+                src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800"
+                alt="Art Integration"
+                class="journal-image"
+              />
+              <div class="journal-content">
+                <p class="journal-date">October 22, 2024</p>
+                <h3>Integrating Art into Your Interior</h3>
+                <p>
+                  How to select and display artwork that complements your design
+                  aesthetic. Transform your space into a personal gallery.
+                </p>
+                <a href="#" class="read-more">
+                  Read More
+                  <span class="material-icons">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="container text-center">
+        <h2>Ready to Transform Your Space?</h2>
+        <p>Let's create something beautiful together</p>
+        <a href="contact.html" class="btn btn-light btn-lg"
+          >Start Your Project</a
+        >
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 mb-4">
+            <h3 class="footer-brand">DesignSpace</h3>
+            <p>
+              Crafting premium interiors that redefine modern luxury and
+              comfort.
+            </p>
+          </div>
+          <div class="col-lg-2 col-md-4 mb-4">
+            <h4>Explore</h4>
+            <ul class="footer-links">
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="#">Designers</a></li>
+              <li><a href="journal.html">Journal</a></li>
+              <li><a href="#">Reviews</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-4 mb-4">
+            <h4>Contact</h4>
+            <ul class="footer-contact">
+              <li>
+                <span class="material-icons">mail</span>
+                hello@designspace.com
+              </li>
+              <li>
+                <span class="material-icons">call</span>
+                +1 (555) 000-1234
+              </li>
+              <li>
+                <span class="material-icons">location_on</span>
+                123 Interior Ave, NY
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-4 mb-4">
+            <h4>Social</h4>
+            <div class="social-icons">
+              <a href="#"><span class="material-icons">share</span></a>
+              <a href="#"><span class="material-icons">public</span></a>
+            </div>
+          </div>
+        </div>
+        <hr class="footer-divider" />
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 DesignSpace Interior Collective. All rights reserved.
+          </p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>

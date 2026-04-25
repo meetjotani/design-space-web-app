@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - DesignSpace</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Google Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">DesignSpace</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="journal.html">Journal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1>Get In Touch</h1>
+            <p class="lead">Let's start a conversation about your dream space</p>
+            <!-- lead is simple bootstrap bigger paragraph file. -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <!-- this div tell gap:5 between 2 box in this page... -->
+            <div class="row g-5">
+                <div class="col-lg-7">
+                    <div class="contact-form">
+                        <h2 class="mb-4">Send Us a Message</h2>
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="firstName">First Name *</label>
+                                        <input type="text" class="form-control" id="firstName" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="lastName">Last Name *</label>
+                                        <input type="text" class="form-control" id="lastName" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="email">Email Address *</label>
+                                        <input type="email" class="form-control" id="email" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="phone">Phone Number</label>
+                                        <input type="tel" class="form-control" id="phone" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="projectType">Project Type *</label>
+                                <select class="form-control" id="projectType" required>
+                                    <option value="">Select a service</option>
+                                    <option value="living">Living Room</option>
+                                    <option value="bedroom">Bedroom</option>
+                                    <option value="kitchen">Kitchen</option>
+                                    <option value="office">Office</option>
+                                    <option value="full">Full Home Design</option>
+                                    <option value="consultation">Consultation Only</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="budget">Budget Range</label>
+                                <select class="form-control" id="budget">
+                                    <option value="">Select budget range</option>
+                                    <option value="10-25k">$10,000 - $25,000</option>
+                                    <option value="25-50k">$25,000 - $50,000</option>
+                                    <option value="50-100k">$50,000 - $100,000</option>
+                                    <option value="100k+">$100,000+</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Tell Us About Your Project *</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            <!-- <div class="form-group">
+                                <label for="timeline">Preferred Timeline</label>
+                                <select class="form-control" id="timeline">
+                                    <option value="">Select timeline</option>
+                                    <option value="immediate">Immediate (0-3 months)</option>
+                                    <option value="near">Near Future (3-6 months)</option>
+                                    <option value="flexible">Flexible (6+ months)</option>
+                                    <option value="planning">Just Planning</option>
+                                </select>
+                            </div> -->
+                            <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="contact-info">
+                        <h2 class="mb-4">Contact Information</h2>
+                        <p class="mb-4">Have a question or ready to start your project? We'd love to hear from you. Reach out through any of these channels.</p>
+                        
+                        <div class="contact-info-item">
+                            <span class="material-icons">location_on</span>
+                            <div>
+                                <h4>Visit Our Studio</h4>
+                                <p>Ahmedabad<br>Near thaltej Metro Station</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <span class="material-icons">call</span>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+91 94097 54321<br>Mon - Fri, 9am - 6pm </p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <span class="material-icons">mail</span>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>meetjotani@gmail.com<br>We respond within 24 hours</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <span class="material-icons">schedule</span>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Monday - Friday: 9:00 AM - 6:00 PM<br>
+                                Saturday: 10:00 AM - 4:00 PM<br>
+                                Sunday: Closed</p>
+                            </div>
+                        </div>
+
+                        
+                            <h4 class="mb-3">Follow Us</h4>
+                            <div class="social-icons">
+                                <a href="#" style="color: var(--secondary-color);"><span class="material-icons" style="font-size: 2rem;">share</span></a>
+                                <a href="#" style="color: var(--secondary-color);"><span class="material-icons" style="font-size: 2rem;">public</span></a>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2412648750455!2d-73.98823492346679!3d40.758895771385654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1703001234567!5m2!1sen!2sus" 
+            width="100%" 
+            height="400" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h3 class="footer-brand">DesignSpace</h3>
+                    <p>Crafting premium interiors that looks modern luxury and comfort.</p>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h4>Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="#">Designers</a></li>
+                        <li><a href="journal.html">Journal</a></li>
+                        <li><a href="#">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <span class="material-icons" href="#">mail</span>
+                            meetjotani@gmail.com
+                        </li>
+                        <li>
+                            <span class="material-icons">call</span>
+                            +91 94097 54321
+                        </li>
+                        <li>
+                            <span class="material-icons">location_on</span>
+                            Ahmedabad Near thaltej Metro Station
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <h4>Social</h4>
+                    <div class="social-icons">
+                        <a href="#"><span class="material-icons">share</span></a>
+                        <a href="#"><span class="material-icons">public</span></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="footer-bottom">
+                <p>&copy; 2024 DesignSpace Interior Collective. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
